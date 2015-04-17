@@ -1,8 +1,8 @@
-![http://videso3d.googlecode.com/svn/wiki/img/bdd.png](http://videso3d.googlecode.com/svn/wiki/img/bdd.png)
+![https://raw.github.com/wiki/BrunoSpy/videso3d/img/bdd.png](https://raw.github.com/wiki/BrunoSpy/videso3d/img/bdd.png)
 
 # Gestionnaire de bases de données #
 
-Le gestionnaire de base de données est accessible via le bouton ![http://videso3d.googlecode.com/svn/trunk/src/resources/database_22.png](http://videso3d.googlecode.com/svn/trunk/src/resources/database_22.png) de la [barre d'outils](WWJ#Actions_accessibles_via_la_barre_d'outils.md).
+Le gestionnaire de base de données est accessible via le bouton ![https://github.com/BrunoSpy/videso3d/raw/master/src/resources/database_22.png](https://github.com/BrunoSpy/videso3d/raw/master/src/resources/database_22.png) de la [barre d'outils](WWJ#Actions_accessibles_via_la_barre_d'outils.md).
 
 # Ajouter une base de données #
 
