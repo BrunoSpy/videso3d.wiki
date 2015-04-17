@@ -8,7 +8,7 @@ La plupart des données de l'AIP sont alors accessibles via le sélecteur de don
 
 <b>Exemple :</b> SIV, TSA et CBA dans l'espace français
 
-![http://videso3d.googlecode.com/svn/wiki/img/aip_siv_tsa.png](http://videso3d.googlecode.com/svn/wiki/img/aip_siv_tsa.png)
+![https://raw.github.com/wiki/BrunoSpy/videso3d/img/aip_siv_tsa.png](https://raw.github.com/wiki/BrunoSpy/videso3d/img/aip_siv_tsa.png)
 
 
 # Visualiser les terrains OACI #
@@ -47,4 +47,4 @@ Vous aurez ainsi accès, pour chaque terrain possédant un code OACI, aux donné
 
 > L'affichage d'un terrain peut se faire soit via le bandeau gauche, soit par la recherche de son code OACI dans le champ recherche.
 
-![http://videso3d.googlecode.com/svn/wiki/img/terrOaci.png](http://videso3d.googlecode.com/svn/wiki/img/terrOaci.png)
+![https://raw.github.com/wiki/BrunoSpy/videso3d/img/terrOaci.png](https://raw.github.com/wiki/BrunoSpy/videso3d/img/terrOaci.png)
