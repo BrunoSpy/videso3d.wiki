@@ -2,7 +2,7 @@ Cette page décrit comment visualiser certaines données provenant des AIS (Aero
 
 # Visualiser les données de l'AIP France #
 
-Pour visualiser en 3D les données de l'AIP France, il faut [ajouter](BDD.md) le fichier au format XML dans les bases de données.
+Pour visualiser en 3D les données de l'AIP France, il faut [ajouter](BDD) le fichier au format XML dans les bases de données.
 
 La plupart des données de l'AIP sont alors accessibles via le sélecteur de données.
 
