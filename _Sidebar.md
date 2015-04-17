@@ -1,10 +1,10 @@
 * [Découvrir Videso 3D](Decouvrir)
   * [Pourquoi Videso 3D](Objectifs)
   * [Fonctionnalités de Videso 3D](Utiliser)
-     * [Visualiser les données systèmes](Donnees)
+     * Visualiser les données systèmes
      * [Visualiser des informations aéronautiques](AIP)
-     * [Analyser les données systèmes](Analyse)
-     * [Visualiser des trajectoires](Trajecto)
+     * Analyser les données systèmes
+     * Visualiser des trajectoires
      * [Visualiser des cartes](Cartes)
    * [Captures d'écran](Screenshots)
    * [Derniers changements](Changelog)
