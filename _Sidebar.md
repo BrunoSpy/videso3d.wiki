@@ -5,7 +5,7 @@
      * [Visualiser des informations aéronautiques](AIP)
      * Analyser les données systèmes
      * Visualiser des trajectoires
-     * [Visualiser des cartes](Cartes)
+     * Visualiser des cartes
    * [Captures d'écran](Screenshots)
    * [Derniers changements](Changelog)
 * [Installer Videso 3D](Installer)
