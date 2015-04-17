@@ -1,4 +1,3 @@
-﻿#labels Featured
 # Qu'est ce que Videso 3D ? #
 
 Videso 3D est logiciel de visualisation en 3D de différentes données provenant des systèmes de la navigation aérienne française.
@@ -7,7 +6,7 @@ Il se destine en particulier aux différentes subdivisions des services d'exploi
 
 Voici un aperçu de la version 0.7.
 
-<img src='http://videso3d.googlecode.com/svn/wiki/img/videso3d_0.7.png' width='800' />
+![0.7](https://raw.github.com/wiki/BrunoSpy/videso3d/img/videso3d_0.7.png)
 
 # Qui fait Videso 3D ? #
 
