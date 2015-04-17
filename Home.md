@@ -1,1 +1,14 @@
-Welcome to the videso3d wiki!
+﻿#labels Featured
+# Qu'est ce que Videso 3D ? #
+
+Videso 3D est logiciel de visualisation en 3D de différentes données provenant des systèmes de la navigation aérienne française.
+
+Il se destine en particulier aux différentes subdivisions des services d'exploitation des [CRNA](http://fr.wikipedia.org/wiki/Centre_en_route_de_la_navigation_a%C3%A9rienne).
+
+Voici un aperçu de la version 0.7.
+
+<img src='http://videso3d.googlecode.com/svn/wiki/img/videso3d_0.7.png' width='800' />
+
+# Qui fait Videso 3D ? #
+
+A l'heure actuelle, seul le CRNA Nord est impliqué dans le développement de cet outil, mais la participation est ouverte à tous et toutes les idées sont les bienvenues.

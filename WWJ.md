@@ -1,0 +1,40 @@
+# Interaction directe à la souris #
+La façon la plus simple et la plus intuitive est de manipuler directement la vue avec la souris :
+
+| **Action** | **Moyen d'interaction** |
+|:-----------|:------------------------|
+| Déplacer | Cliquer-glisser avec le bouton gauche. |
+| Zoom | Molette de la souris |
+| Faire une rotation | Cliquer-glisser avec le bouton droit, vers la gauche ou vers la droite. |
+| Incliner la vue | Cliquer-glisser avec le bouton droit, vers le haut ou vers le bas. |
+
+
+# Commandes accessibles au clavier #
+
+| **Action** | **Touche clavier** |
+|:-----------|:-------------------|
+| Arrêter l'animation | Barre d'espace |
+| Réinitialiser l'orientation | N |
+| Réinitialiser l'orientation et l'inclinaison | R |
+
+
+# Actions accessibles via la barre d'outils #
+
+![http://videso3d.googlecode.com/svn/wiki/img/toolbar.png](http://videso3d.googlecode.com/svn/wiki/img/toolbar.png)
+
+La barre d'outils permet certaines actions particulières :
+
+| **Action** | **Bouton/Champ** |
+|:-----------|:-----------------|
+| Effacer toutes les données et réinitialiser la vue | ![http://videso3d.googlecode.com/svn/trunk/src/resources/reset_22.png](http://videso3d.googlecode.com/svn/trunk/src/resources/reset_22.png) |
+| Configurer l'application | ![http://videso3d.googlecode.com/svn/trunk/src/resources/configure.png](http://videso3d.googlecode.com/svn/trunk/src/resources/configure.png) |
+| [Analyser les données Stip/Stpv](Analyser.md) | ![http://videso3d.googlecode.com/svn/trunk/src/resources/analyze_22.png](http://videso3d.googlecode.com/svn/trunk/src/resources/analyze_22.png) |
+| Enregistrer la vue 3D | ![http://videso3d.googlecode.com/svn/trunk/src/resources/snapshot.png](http://videso3d.googlecode.com/svn/trunk/src/resources/snapshot.png) |
+| [Ajouter des images géoréférencées](Carto.md) | ![http://videso3d.googlecode.com/svn/trunk/src/resources/add_geotiff_22.png](http://videso3d.googlecode.com/svn/trunk/src/resources/add_geotiff_22.png) |
+| [Ajouter des trajectoires](Trajectoires.md) | ![http://videso3d.googlecode.com/svn/trunk/src/resources/plus_traj_22.png](http://videso3d.googlecode.com/svn/trunk/src/resources/plus_traj_22.png) |
+| [Ajouter/changer une base de données](BDD.md) | ![http://videso3d.googlecode.com/svn/trunk/src/resources/database_22.png](http://videso3d.googlecode.com/svn/trunk/src/resources/database_22.png) |
+| Ajouter un fond blanc sur la France | Bouton "Fond" |
+| Mesurer des distances | Bouton "Alidade" |
+| Activer une projection 2D | Bouton "2D/3D" (projection Mercator par défaut) |
+| Exagérer l'échelle verticale | Slider "Exagération verticale" |
+| Rechercher un élément Stip ou des coordonnées | Champ de recherche (centre la vue sur l'élément recherché)|
